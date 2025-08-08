@@ -1,0 +1,7 @@
+配置git用户名及邮箱
+git config --global user.name "Jackey-chen-550"
+git config --global user.email "chenzhiqiang_145@163.com"
+git config --global user.password "pahkez-Cuztyf-dinvo5"
+生成密钥文件
+ssh-keygen -t rsa -C "chenzhiqiang_145@163.com"
+将生成的公钥文件id_rsa.pub中的内容添加到github中的ssh keys中
